@@ -1,0 +1,22 @@
+[
+  {
+    "name": "🪨 Coal (Batu Bara)",
+    "description": "ADRO, PTBA, ITMG, BUMI, INDY, DOID",
+    "stocks": ["ADRO.JK", "PTBA.JK", "ITMG.JK", "BUMI.JK", "INDY.JK", "DOID.JK"]
+  },
+  {
+    "name": "🔋 Nickel (Nikel & EV)",
+    "description": "ANTM, INCO, NCKL, MBMA, HRUM",
+    "stocks": ["ANTM.JK", "INCO.JK", "NCKL.JK", "MBMA.JK", "HRUM.JK"]
+  },
+  {
+    "name": "🥇 Gold & Copper (Emas)",
+    "description": "MDKA, AMMN, BRMS, PSAB",
+    "stocks": ["MDKA.JK", "AMMN.JK", "BRMS.JK", "PSAB.JK"]
+  },
+  {
+    "name": "🛢️ Oil & Gas (Minyak)",
+    "description": "MEDC, AKRA, PGAS, ELSA",
+    "stocks": ["MEDC.JK", "AKRA.JK", "PGAS.JK", "ELSA.JK"]
+  }
+]

@@ -1,0 +1,83 @@
+[
+
+  {
+    "name": "Happy Hapsoro",
+    "description": "Basis Rukun Raharja, Energi & Diversifikasi",
+    "stocks": [
+      "RAJA.JK",
+      "CBPE.JK",
+      "OASA.JK",
+      "MINA.JK",
+      "PSKT.JK",
+      "BUVA.JK"
+    ]
+  },
+  {
+    "name": "Prajogo Pangestu",
+    "description": "Barito Group (Energi, Petrokimia & Geothermal)",
+    "stocks": [
+      "BREN.JK",
+      "TPIA.JK",
+      "BRPT.JK",
+      "CUAN.JK",
+      "PTRO.JK"
+    ]
+  },
+  {
+    "name": "Hartono Bersaudara",
+    "description": "Djarum Group (Perbankan, Menara & Digital)",
+    "stocks": [
+      "BBCA.JK",
+      "TOWR.JK",
+      "BELI.JK"
+    ]
+  },
+  {
+    "name": "Keluarga Salim",
+    "description": "Indofood, Retail, Energi & Tambang",
+    "stocks": [
+      "INDF.JK",
+      "ICBP.JK",
+      "AMMN.JK",
+      "MEDC.JK",
+      "DCII.JK"
+    ]
+  },
+  {
+    "name": "Low Tuck Kwong",
+    "description": "Raja Batubara & Kesehatan",
+    "stocks": [
+      "BYAN.JK",
+      "SAMF.JK"
+    ]
+  },
+  {
+    "name": "Grup Astra",
+    "description": "Otomotif, Alat Berat & Agrikultur",
+    "stocks": [
+      "ASII.JK",
+      "UNTR.JK",
+      "AALI.JK"
+    ]
+  },
+  {
+    "name": "Sinar Mas (Keluarga Widjaja)",
+    "description": "Kertas, Sawit, Properti & Energi",
+    "stocks": [
+      "INKP.JK",
+      "TKIM.JK",
+      "BSDE.JK",
+      "DSSA.JK"
+    ]
+  },
+  {
+    "name": "Agnostik / Tech",
+    "description": "Saham Teknologi & Bank Digital",
+    "stocks": [
+      "GOTO.JK",
+      "BUKA.JK",
+      "EMTK.JK",
+      "ARTO.JK"
+    ]
+  }
+]
